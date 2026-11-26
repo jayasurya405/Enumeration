@@ -104,6 +104,8 @@ Username guessing tool primarily for use against the default Solaris SMTP servic
 In metasploit list all the usernames using head /etc/passwd or cat /etc/passwd:
 select any username in the first column of the above file and check the same
 ## output
+<img width="1920" height="1080" alt="Screenshot 2026-11-26 125400" src="https://github.com/user-attachments/assets/c561e864-4872-4e93-a9e5-a7e3d89d37cd" />
+
 ![smtp](./img/smtp.png)
 
 
@@ -113,7 +115,7 @@ Telnet allows to connect to remote host based on the port no. For smtp port no i
 telnet <host address> 25 to connect
 and issue appropriate commands
 ### output
-![img](img/image13.png)
+<img width="542" height="367" alt="image" src="https://github.com/user-attachments/assets/485e8210-5868-419f-b4c7-6d31a7513ca6" />
 
   
 
